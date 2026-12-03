@@ -99,6 +99,8 @@ endmodule
 
 
 ### Simulation Waveforms
+<img width="1917" height="1018" alt="Exp 7 Output" src="https://github.com/user-attachments/assets/36c63cf6-0b20-4fa2-92ce-54f2ef003be2" />
+
 
 
 
